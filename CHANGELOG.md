@@ -12,6 +12,8 @@ change. See [CONTRIBUTING.md](CONTRIBUTING.md#changelog) for details.
 - `docs/markdown`: Document attributes and signals excluded from code generation
   (`ignore_code_generation_annotations`, on by default), and skip namespace pages
   with nothing on an enabled page.
+- `docs/markdown`: Anchor attributes by their key as-is (`#http.request.method`),
+  so keys that differ only in `_` vs `.` don't share an anchor.
 - `docs/markdown`: Generates Markdown documentation for a semantic convention
   registry - namespace-first pages for attributes, spans, metrics, events, and
   entities, plus embeddable snippet tables and configurable cross-registry
