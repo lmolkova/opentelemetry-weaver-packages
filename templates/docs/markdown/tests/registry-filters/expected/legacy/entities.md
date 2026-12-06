@@ -23,4 +23,4 @@ A legacy device.
 
 | Role | Key | Stability | [Requirement Level](https://opentelemetry.io/docs/specs/semconv/general/attribute-requirement-level/) | Value Type | Description | Example Values |
 | --- | --- | --- | --- | --- | --- | --- |
-| Identity | [`legacy.device.id`](/legacy/README.md#legacy-device-id) | ![Deprecated](https://img.shields.io/badge/-deprecated-red) ![Development](https://img.shields.io/badge/-development-blue) | `Required` | string | Identifier of the legacy device.<br>**Obsoleted:** Legacy devices are no longer described. | `dev-1` |
+| Identity | [`legacy.device.id`](/legacy/README.md#legacy.device.id) | ![Deprecated](https://img.shields.io/badge/-deprecated-red) ![Development](https://img.shields.io/badge/-development-blue) | `Required` | string | Identifier of the legacy device.<br>**Obsoleted:** Legacy devices are no longer described. | `dev-1` |
