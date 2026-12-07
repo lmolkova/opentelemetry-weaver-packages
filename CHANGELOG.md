@@ -14,6 +14,8 @@ change. See [CONTRIBUTING.md](CONTRIBUTING.md#changelog) for details.
   with nothing on an enabled page, and drop the empty overview table on signal
   pages where every signal is deprecated. The registry index only mentions the
   pages it generates, and empty-string examples render as `""`.
+- `docs/markdown`: Keep the note of deprecated attributes, next to their
+  deprecation text.
 - `docs/markdown`: Generates Markdown documentation for a semantic convention
   registry - namespace-first pages for attributes, spans, metrics, events, and
   entities, plus embeddable snippet tables and configurable cross-registry
