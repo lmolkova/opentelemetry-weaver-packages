@@ -19,4 +19,4 @@
 
 | Key | Stability | Value Type | Description | Example Values |
 | --- | --- | --- | --- | --- |
-| <a id="legacy-device-id">`legacy.device.id`</a> | ![Deprecated](https://img.shields.io/badge/-deprecated-red) ![Development](https://img.shields.io/badge/-development-blue)<br>Legacy devices are no longer described. | string | Identifier of the legacy device. | `dev-1` |
+| <a id="legacy.device.id">`legacy.device.id`</a> | ![Deprecated](https://img.shields.io/badge/-deprecated-red) ![Development](https://img.shields.io/badge/-development-blue)<br>Legacy devices are no longer described. | string | Identifier of the legacy device. | `dev-1` |
